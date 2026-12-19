@@ -36,8 +36,8 @@ We will compare the original base model against the fine-tuned model using Pytho
 * Explanation clarity  
 
 ### Model Links
-Hugging Face: `coming soon`  
-Kaggle: `coming soon`  
+Hugging Face: https://huggingface.co/balayokesh/PyFix-AI  
+Kaggle: https://www.kaggle.com/models/balayokeshmani/pyfix-ai
 
 Submission for Adaptive Intelligence Challenge 2026
 Organised by Adaption and HackCulture.
